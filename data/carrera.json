@@ -1,0 +1,467 @@
+{
+  "academia": {
+    "nombre": "EduConnectRubén",
+    "nombreCompleto": "Academia Educativa «EduConnectRubén»",
+    "autor": "Prof. Rubén Condori Lazo",
+    "pais": "Bolivia",
+    "edicion": "Edición Oficial 2026–2027",
+    "estandar": "v22.2",
+    "portalUrl": "https://educonnectruben-portal.netlify.app/#carreras",
+    "promptsAppUrl": "https://prompts-notebook-lm-p0zl.netlify.app/"
+  },
+  "carrera": {
+    "numero": "04",
+    "codigo": "SRC",
+    "nombre": "Soporte Técnico, Redes y Cámaras (CCTV)",
+    "emoji": "📡",
+    "enfoque": "Mantenimiento de PC/laptops, reparación básica de celulares, cableado estructurado, WiFi y montaje de cámaras CCTV.",
+    "salida": "Taller técnico, formateo/reparación a domicilio, redes para oficinas e instalación de cámaras.",
+    "nota": "Prevención eléctrica, uso de pulsera antiestática y respeto a la privacidad en CCTV.",
+    "completados": 0,
+    "totalModulos": 20,
+    "driveUrl": "https://drive.google.com/drive/folders/1iP2x_MKumOCmyVy4WDZtyrblRHWgY74_",
+    "mallaPdf": "https://drive.google.com/file/d/1n6QtplaxQIJi1gwoSjWXfup20B9Fcui4/view",
+    "mallaDoc": "https://docs.google.com/document/d/1nn_TdjUoR73QyKqF_BgcDzeDHCJV9quEa2QON2ScWUc/edit",
+    "area": {
+      "id": "A",
+      "titulo": "Área A",
+      "nombre": "Tecnología y Sistemas",
+      "color": "#1A56C4",
+      "dark": "#0F357D",
+      "soft": "rgba(26, 86, 196, 0.14)",
+      "border": "rgba(96, 165, 250, 0.42)",
+      "glow": "#60A5FA",
+      "emoji": "💻"
+    }
+  },
+  "semestres": [
+    {
+      "numero": 1,
+      "titulo": "Semestre 1 — Nivel Técnico Básico",
+      "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+      "modulos": [
+        {
+          "numero": 1,
+          "localNum": 1,
+          "semestre": 1,
+          "titulo": "Taller y Seguridad",
+          "label": "Módulo 1: Taller y Seguridad",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+          "temas": [
+            "SRC-S1-M1-T1: Seguridad Eléctrica y Antiestática",
+            "SRC-S1-M1-T2: Herramientas Esenciales de Taller",
+            "SRC-S1-M1-T3: Uso Básico del Multímetro",
+            "SRC-S1-M1-T4: Orden, Inventario y Ética Técnica"
+          ]
+        },
+        {
+          "numero": 2,
+          "localNum": 2,
+          "semestre": 1,
+          "titulo": "Hardware de PC",
+          "label": "Módulo 2: Hardware de PC",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+          "temas": [
+            "SRC-S1-M2-T1: Placa Madre, CPU, RAM y Discos",
+            "SRC-S1-M2-T2: Fuente de Poder y Refrigeración",
+            "SRC-S1-M2-T3: Ensamblaje Completo Paso a Paso",
+            "SRC-S1-M2-T4: Diagnóstico de Arranque (POST)"
+          ]
+        },
+        {
+          "numero": 3,
+          "localNum": 3,
+          "semestre": 1,
+          "titulo": "Mantenimiento de PC",
+          "label": "Módulo 3: Mantenimiento de PC",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+          "temas": [
+            "SRC-S1-M3-T1: Mantenimiento Preventivo y Polvo",
+            "SRC-S1-M3-T2: Cambio de Pasta Térmica y Cables",
+            "SRC-S1-M3-T3: Actualización a SSD y más RAM",
+            "SRC-S1-M3-T4: Clonación y Respaldo de Datos"
+          ]
+        },
+        {
+          "numero": 4,
+          "localNum": 4,
+          "semestre": 1,
+          "titulo": "Software y Formateo",
+          "label": "Módulo 4: Software y Formateo",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+          "temas": [
+            "SRC-S1-M4-T1: Configuración de BIOS / UEFI",
+            "SRC-S1-M4-T2: Instalación de Windows y Linux",
+            "SRC-S1-M4-T3: Controladores, Office y Antivirus",
+            "SRC-S1-M4-T4: Recuperación de Archivos Básicos"
+          ]
+        },
+        {
+          "numero": 5,
+          "localNum": 5,
+          "semestre": 1,
+          "titulo": "Soporte Integrador",
+          "label": "Módulo 5: Soporte Integrador",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1hXQKeu5OEhjR9YtJtCy-QnhmSN0cdxFX",
+          "temas": [
+            "SRC-S1-M5-T1: Checklist de Recepción de Equipos",
+            "SRC-S1-M5-T2: Diagnóstico Estructurado de Fallas",
+            "SRC-S1-M5-T3: Cotización de Reparación en Bs.",
+            "SRC-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Semestre 2 — Nivel Técnico Auxiliar",
+      "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+      "modulos": [
+        {
+          "numero": 6,
+          "localNum": 1,
+          "semestre": 2,
+          "titulo": "Diagnóstico de Laptops",
+          "label": "Módulo 6: Diagnóstico de Laptops",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+          "temas": [
+            "SRC-S2-M1-T1: Apertura Segura de Laptops",
+            "SRC-S2-M1-T2: Cambio de RAM, Disco y Batería",
+            "SRC-S2-M1-T3: Teclado, Bisagras y Pantalla",
+            "SRC-S2-M1-T4: Limpieza Térmica en Portátiles"
+          ]
+        },
+        {
+          "numero": 7,
+          "localNum": 2,
+          "semestre": 2,
+          "titulo": "Celulares: Software",
+          "label": "Módulo 7: Celulares: Software",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+          "temas": [
+            "SRC-S2-M2-T1: Diagnóstico Android y iOS",
+            "SRC-S2-M2-T2: Respaldos, Restauración y Flasheo",
+            "SRC-S2-M2-T3: Detección de Batería y Fallas App",
+            "SRC-S2-M2-T4: Seguridad de Cuentas y FRP Legal"
+          ]
+        },
+        {
+          "numero": 8,
+          "localNum": 3,
+          "semestre": 2,
+          "titulo": "Celulares: Hardware",
+          "label": "Módulo 8: Celulares: Hardware",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+          "temas": [
+            "SRC-S2-M3-T1: Herramientas de Microapertura",
+            "SRC-S2-M3-T2: Cambio de Batería y Módulo",
+            "SRC-S2-M3-T3: Revisión de Pin de Carga y Audio",
+            "SRC-S2-M3-T4: Pruebas de Control Post-Armado"
+          ]
+        },
+        {
+          "numero": 9,
+          "localNum": 4,
+          "semestre": 2,
+          "titulo": "Impresoras y Escáneres",
+          "label": "Módulo 9: Impresoras y Escáneres",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+          "temas": [
+            "SRC-S2-M4-T1: Tipos de Impresoras (Tinta/Láser)",
+            "SRC-S2-M4-T2: Limpieza de Cabezales y Rodillos",
+            "SRC-S2-M4-T3: Compartir Impresoras por WiFi/LAN",
+            "SRC-S2-M4-T4: Mantenimiento Preventivo de Oficina"
+          ]
+        },
+        {
+          "numero": 10,
+          "localNum": 5,
+          "semestre": 2,
+          "titulo": "Taller y Clientes",
+          "label": "Módulo 10: Taller y Clientes",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WgRktPDcHe2qO3GAMhTvIaSYT-tUWgPB",
+          "temas": [
+            "SRC-S2-M5-T1: Lista de Precios de Taller (Bs.)",
+            "SRC-S2-M5-T2: Registro de Garantías y Repuestos",
+            "SRC-S2-M5-T3: Atención Clara por WhatsApp",
+            "SRC-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Semestre 3 — Nivel Técnico Medio I",
+      "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+      "modulos": [
+        {
+          "numero": 11,
+          "localNum": 1,
+          "semestre": 3,
+          "titulo": "Cableado Estructurado",
+          "label": "Módulo 11: Cableado Estructurado",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+          "temas": [
+            "SRC-S3-M1-T1: Categorías Cat5e/Cat6 y Conectores",
+            "SRC-S3-M1-T2: Ponchado T568A/B y Probador",
+            "SRC-S3-M1-T3: Canaletas, Cajas y Rack Básico",
+            "SRC-S3-M1-T4: Buenas Prácticas de Tendido"
+          ]
+        },
+        {
+          "numero": 12,
+          "localNum": 2,
+          "semestre": 3,
+          "titulo": "Routers y Redes WiFi",
+          "label": "Módulo 12: Routers y Redes WiFi",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+          "temas": [
+            "SRC-S3-M2-T1: Configuración de Router y AP",
+            "SRC-S3-M2-T2: Cobertura Mesh y Canales WiFi",
+            "SRC-S3-M2-T3: DHCP, IP Estática e Invitados",
+            "SRC-S3-M2-T4: Diagnóstico de Velocidad y Cortes"
+          ]
+        },
+        {
+          "numero": 13,
+          "localNum": 3,
+          "semestre": 3,
+          "titulo": "Cámaras Analógicas HD",
+          "label": "Módulo 13: Cámaras Analógicas HD",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+          "temas": [
+            "SRC-S3-M3-T1: Tipos de Cámaras (Domo/Bala/PTZ)",
+            "SRC-S3-M3-T2: Fuentes 12V, Balun y Coaxial/UTP",
+            "SRC-S3-M3-T3: Conexión a DVR y Disco Duro",
+            "SRC-S3-M3-T4: Instalación Física en Exterior"
+          ]
+        },
+        {
+          "numero": 14,
+          "localNum": 4,
+          "semestre": 3,
+          "titulo": "Cámaras IP y NVR",
+          "label": "Módulo 14: Cámaras IP y NVR",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+          "temas": [
+            "SRC-S3-M4-T1: Cámaras IP vs. Analógicas HD",
+            "SRC-S3-M4-T2: Switches PoE y Configuración NVR",
+            "SRC-S3-M4-T3: Visualización Remota en Celular",
+            "SRC-S3-M4-T4: Grabación por Movimiento y Alertas"
+          ]
+        },
+        {
+          "numero": 15,
+          "localNum": 5,
+          "semestre": 3,
+          "titulo": "Proyecto CCTV y Red",
+          "label": "Módulo 15: Proyecto CCTV y Red",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wbfbIQ6D5baMbS9sBpa5epU6IG6ZQdpb",
+          "temas": [
+            "SRC-S3-M5-T1: Levantamiento y Puntos Ciegos",
+            "SRC-S3-M5-T2: Cálculo de Almacenamiento y Fuente",
+            "SRC-S3-M5-T3: Pruebas Nocturnas y de Grabación",
+            "SRC-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Semestre 4 — Nivel Técnico Medio II",
+      "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+      "modulos": [
+        {
+          "numero": 16,
+          "localNum": 1,
+          "semestre": 4,
+          "titulo": "Seguridad y Privacidad",
+          "label": "Módulo 16: Seguridad y Privacidad",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+          "temas": [
+            "SRC-S4-M1-T1: Endurecer DVR/NVR y Cámaras IP",
+            "SRC-S4-M1-T2: Acceso Seguro Sin Exponer Puertos",
+            "SRC-S4-M1-T3: Señalización y Privacidad Legal",
+            "SRC-S4-M1-T4: Políticas para Hogares y Tiendas"
+          ]
+        },
+        {
+          "numero": 17,
+          "localNum": 2,
+          "semestre": 4,
+          "titulo": "Alarmas y Cercos",
+          "label": "Módulo 17: Alarmas y Cercos",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+          "temas": [
+            "SRC-S4-M2-T1: Sensores de Movimiento y Puerta",
+            "SRC-S4-M2-T2: Integración Cámara + Alarma",
+            "SRC-S4-M2-T3: Control de Acceso y Porteros",
+            "SRC-S4-M2-T4: Mantenimiento de Baterías/Panel"
+          ]
+        },
+        {
+          "numero": 18,
+          "localNum": 3,
+          "semestre": 4,
+          "titulo": "Energía y UPS",
+          "label": "Módulo 18: Energía y UPS",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+          "temas": [
+            "SRC-S4-M3-T1: Cálculo Básico de Consumo (Watts)",
+            "SRC-S4-M3-T2: Selección e Instalación de UPS",
+            "SRC-S4-M3-T3: Protectores de Pico y Tierra",
+            "SRC-S4-M3-T4: Continuidad para Cámaras y Router"
+          ]
+        },
+        {
+          "numero": 19,
+          "localNum": 4,
+          "semestre": 4,
+          "titulo": "Fibra y Enlaces Base",
+          "label": "Módulo 19: Fibra y Enlaces Base",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+          "temas": [
+            "SRC-S4-M4-T1: Introducción a Fibra Óptica FTTH",
+            "SRC-S4-M4-T2: Enlaces Punto a Punto (Conceptos)",
+            "SRC-S4-M4-T3: Diagnóstico de Señal y Atenuación",
+            "SRC-S4-M4-T4: Orden en Gabinetes y Etiquetado"
+          ]
+        },
+        {
+          "numero": 20,
+          "localNum": 5,
+          "semestre": 4,
+          "titulo": "Negocio de Servicio",
+          "label": "Módulo 20: Negocio de Servicio",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qVt-cEt3KaZW1BBpGkHIyLPEs6Lhxzqd",
+          "temas": [
+            "SRC-S4-M5-T1: Cómo Cotizar Instalación CCTV (Bs.)",
+            "SRC-S4-M5-T2: Contratos de Mantenimiento Mensual",
+            "SRC-S4-M5-T3: Portafolio de Obras y Garantía",
+            "SRC-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+          ]
+        }
+      ]
+    }
+  ]
+}
